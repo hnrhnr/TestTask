@@ -11,7 +11,7 @@ public class LogFileProcessorTests
     {
         string tempDirectory = Path.Combine(
             Path.GetTempPath(),
-            DateTime.Now.ToString("dd-MM-yyyy"));
+            DateTime.Now.ToString("dd-MM-yyyy HHmmss"));
 
         Directory.CreateDirectory(tempDirectory);
 
